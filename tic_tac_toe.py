@@ -137,9 +137,8 @@ def reset_board():
     )
 
 
-# -------------------
 # Minimax Functions
-# -------------------
+
 
 def get_board():
     return [button["text"] for button in buttons]
